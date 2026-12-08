@@ -3,7 +3,7 @@
 My name is Justin. I am a multi-language Independent Full-Stack Developer with a passion in college football, data science, computational biology, and web development. Here are my notable projects that I am actively working on:
 
 - [fbsplayoffreform](https://github.com/justincoding618/fbsplayoffreform): This is a website of my proposed college football playoff project; you can go to the website directly through [here](https://justincoding618.github.io/fbsplayoffreform/)
-- [fbsregularseasonreform](https://github.com/justincoding618/fbsregularseasonreform): This is another website where I look into how regular seasons can be adjusted; you can directly go to the website through [here](https://justincoding618.github.io/fbsregularseasonreform/)
+- [fbsregularseasonreform](https://github.com/justincoding618/fbsregularseasonreform): This is another website where I look into how regular seasons in Division I FBS can be adjusted; you can directly go to the website through [here](https://justincoding618.github.io/fbsregularseasonreform/)
 - collegeplayoffcrown: This is a website of my proposed secondary college football playoff project for teams that do not make the main playoff field; this is currently under construction and will become public when it is available
 
 I have knowledge and skills in Web Development Technologies (HTML, CSS, and JavaScript), Python, C#, SQL, Linux, and introductory knowledge in PHP, C, C++, R, and Java.
