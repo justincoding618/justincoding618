@@ -8,6 +8,8 @@ My name is Justin. I am a multi-language Independent Full-Stack Developer with a
 
 I have knowledge and skills in Web Development Technologies (HTML, CSS, and JavaScript), Python, C#, SQL, Linux, and introductory knowledge in PHP, C, C++, R, and Java.
 
+You may also check out my portfolio [here](https://justincoding618.github.io/justincoding.github.io/).
+
 Fun Fact: My original career path was going into Medical School and becoming a doctor. I also pivoted into becoming a scientific researcher. However, I decided to move away from wet-lab and into the computer science world because I enjoy what coding has to offer.
 
 <!--
