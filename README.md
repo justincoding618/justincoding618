@@ -6,7 +6,7 @@ My name is Justin. I am a multi-language Independent Full-Stack Developer with a
 - [fbsregularseasonreform](https://github.com/justincoding618/fbsregularseasonreform): This is another website where I look into how regular seasons in Division I FBS can be adjusted; you can directly go to the website through [here](https://justincoding618.github.io/fbsregularseasonreform/)
 - collegeplayoffcrown: This is a website of my proposed secondary college football playoff project for teams that do not make the main playoff field; this is currently under construction and will become public when it is available
 
-I have knowledge and skills in Web Development Technologies (HTML, CSS, and JavaScript), Python, C#, SQL, Linux, and introductory knowledge in PHP, C, C++, R, and Java.
+I have knowledge and skills in Web Development Technologies (HTML, CSS, and JavaScript), Python, C#, SQL, Linux, and R, and introductory knowledge in PHP, C, C++, and Java.
 
 You may also check out my portfolio [here](https://justincoding618.github.io/justincoding.github.io/).
 
