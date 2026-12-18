@@ -1,4 +1,4 @@
-## Hey there!
+## Hey There!
 
 My name is Justin. I am a multi-language Independent Full-Stack Developer with a passion in college football, data science, computational biology, and web development. Here are my notable projects that I am actively working on:
 
